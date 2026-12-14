@@ -1,17 +1,15 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<style>body{margin:0}</style>
-<title>Parrot bot terms</title>
-<meta name="claude:search" content="Terms of Service and Privacy Policy page for Parrot, a Discord bot that repeats a set message in chosen channels. A plain one-page legal document with two sections, terms and privacy.">
-<meta name="claude:viewport-fit-sides" content="cover">
+<title>Parrot — Terms of Service &amp; Privacy Policy</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
 <style>
-/* layout: one readable column, two documents with jump links */
 :root{--bg:#f6f8f7;--fg:#17211d;--muted:#57655f;--accent:#0b7a53;--line:#d5ded9}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111714;--fg:#e5ede9;--muted:#9bada5;--accent:#4fd3a0;--line:#2a3732;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#111714;--fg:#e5ede9;--muted:#9bada5;--accent:#4fd3a0;--line:#2a3732;color-scheme:dark}
-body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
 main{max-width:65ch;margin:0 auto;padding-block:48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
 h1{font-size:2.2rem;margin:0 0 8px}
@@ -22,34 +20,47 @@ p{margin:8px 0}
 a{color:var(--accent);font-weight:600;margin-right:16px}
 code{font-size:.9em}
 </style>
+</head>
+<body>
 <main>
 <h1>Parrot</h1>
-<p class="muted">A Discord bot that repeats a set message. Effective December 13, 2026.</p>
+<p class="muted">A Discord bot for automated server setup, mini-games, and a shared server pet. Effective December 13, 2026.</p>
 <p><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></p>
 
 <h2 id="terms">Terms of Service</h2>
-<p>By adding or using Parrot, you agree to these terms.</p>
+<p>By adding or using Parrot in your Discord server, you agree to these terms.</p>
+
 <h3>What Parrot does</h3>
-<p>It posts a message you choose, in a channel you choose, on a timer. By default, only members with the Manage Server permission can use its commands.</p>
+<p>Parrot provides automated server channel and category creation via <code>/setup</code>, interactive chat mini-games (such as <code>/trivia</code>, <code>/rps</code>, <code>/eightball</code>, and <code>/roll</code>), and a shared virtual server pet system (<code>/pet</code>, <code>/feed</code>, and <code>/play</code>). Administrative commands like <code>/setup</code> are restricted to members with the Manage Server permission.</p>
+
 <h3>Rules</h3>
-<p>Follow Discord's Terms of Service and Community Guidelines, including its minimum age. Do not use Parrot to spam, raid, harass, advertise without permission, or post illegal or harmful content. Only use it where the server's owners allow it.</p>
+<p>You must follow Discord's Terms of Service and Community Guidelines, including minimum age requirements. Do not use Parrot to spam, raid, harass, advertise without permission, or generate illegal or harmful content. Only add or use Parrot in servers where the server owners authorize it.</p>
+
 <h3>Your responsibility</h3>
-<p>You are responsible for the messages you set it to post.</p>
+<p>Server administrators and users are responsible for how Parrot's setup and interactive commands are used within their servers.</p>
+
 <h3>Availability</h3>
-<p>Parrot is provided as is, with no guarantee that it will be online or error free. It may change or shut down at any time. Access can be removed from anyone who breaks these terms.</p>
+<p>Parrot is provided as is, with no guarantee of continuous uptime or error-free operation. Features may change or be discontinued at any time. Access may be revoked from any user or server that violates these terms.</p>
+
 <h3>Changes</h3>
-<p>Updates to these terms appear on this page with a new effective date.</p>
+<p>Updates to these terms will be posted on this page with an updated effective date.</p>
 
 <h2 id="privacy">Privacy Policy</h2>
+
 <h3>What is stored</h3>
-<p>For each repeating message: the server ID, channel ID, message text, time between posts, and when it was last sent.</p>
+<p>To keep server features working across restarts, Parrot may store minimal server-level data such as your Discord server ID, configured channel IDs, and shared server pet stats (hunger, joy, XP, and level).</p>
+
 <h3>What is not stored</h3>
-<p>Parrot does not read or save the chat messages in your server, and it does not save information about members.</p>
-<h3>How it is used and shared</h3>
-<p>The data is used only to post your repeating messages. It is kept in a file on the computer that runs the bot. It is not sold or shared. Messages are delivered through Discord, which has its own privacy policy.</p>
+<p>Parrot does not read, log, or store general chat messages in your server, nor does it collect personal information, passwords, or private user data.</p>
+
+<h3>How data is used and shared</h3>
+<p>Stored data is used strictly to operate Parrot's commands and maintain server pet progress. It is kept locally by the bot's operator and is never sold or shared with third parties. All interactions take place through Discord, which is governed by Discord's own privacy policy.</p>
+
 <h3>Deleting your data</h3>
-<p>Run <code>/repeat_stop</code> on a channel to delete its saved entry. Run it before removing the bot, or ask the operator to delete your data.</p>
+<p>Removing Parrot from your server stops all further data collection. To request manual deletion of your server's stored pet or configuration data, contact the operator below.</p>
 
 <h2>Contact</h2>
-<p>For questions or deletion requests, contact the bot's operator on Discord: <strong>@snvnt</strong></p>
+<p>For questions, support, or data deletion requests, contact the bot's operator on Discord: <strong>@snvnt</strong></p>
 </main>
+</body>
+</html>
