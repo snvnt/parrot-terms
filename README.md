@@ -17,6 +17,7 @@ A Discord bot that repeats messages, looks after a shared server pet, sends anim
 | `/rps move` | Rock paper scissors |
 | `/eightball question` | Magic 8-ball |
 | `/roll sides` | Rolls a die |
+| `/setup` | sets up channels in a server | (still in beta)
 
 ## Setup
 
