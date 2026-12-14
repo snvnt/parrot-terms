@@ -40,3 +40,4 @@ Never upload or share `.env`. If your token leaks, reset it in the Developer Por
 ## Rules
 
 Only use the repeater where the server's owners allow it. No spam or raids.
+IF YOU USE THIS BOT FOR A RAID, WE ARE NOT RESPONSIBLE
